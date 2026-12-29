@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A simple and modern task manager">
+  <title>TaskFlow | My To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <main class="app">
+    <header class="header">
+      <div>
+        <p class="eyebrow">YOUR PERSONAL SPACE</p>
+        <h1>Task<span>Flow.</span></h1>
+        <p class="subtitle">Make today count, one task at a time.</p>
+      </div>
+      <div class="date" id="todayDate"></div>
+    </header>
+
+    <section class="stats">
+      <div class="stat-card">
+        <span>Total Tasks</span>
+        <strong id="totalCount">0</strong>
+      </div>
+      <div class="stat-card">
+        <span>Active</span>
+        <strong id="activeCount">0</strong>
+      </div>
+      <div class="stat-card">
+        <span>Completed</span>
+        <strong id="completedCount">0</strong>
+      </div>
+    </section>
+
+    <section class="task-panel">
+      <h2>My Tasks</h2>
+      <p class="panel-subtitle">Organize your day and stay productive.</p>
+
+      <form id="taskForm" class="task-form">
+        <input
+          type="text"
+          id="taskInput"
+          placeholder="What needs to be done?"
+          maxlength="120"
+          autocomplete="off"
+          required
+        >
+        <button type="submit" class="add-btn">+ Add Task</button>
+      </form>
+
+      <div class="filters">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="active">Active</button>
+        <button class="filter" data-filter="completed">Completed</button>
+      </div>
+
+      <div id="taskList" class="task-list"></div>
+
+      <div id="emptyState" class="empty-state">
+        <div class="empty-icon">✦</div>
+        <h3>No tasks yet!</h3>
+        <p>Add your first task and get started.</p>
+      </div>
+
+      <footer class="task-footer">
+        <span id="remainingText">0 tasks remaining</span>
+        <button id="clearCompleted" class="clear-btn">
+          Clear completed
+        </button>
+      </footer>
+    </section>
+
+    <p class="footer-note">Built with focus & consistency ✦</p>
+  </main>
+
+</body>
+</html>
